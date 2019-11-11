@@ -1,9 +1,20 @@
 # Documentation
 
-To run the plugin, click on _Tools_ menu and then _Run OpenCppCoverage_.
-You can also use the default shortcut _Ctrl R, Ctrl C_.
+This plugin provides an integration of OpenCppCoverage into Visual Studio.
 
-This will open the _settings window_.
+The main command can be run by clicking on `Tools` menu and then `OpenCppCoverage Settings`. 
+This command opens the [Settings window](#settings-window) for the startup project. 
+The default shortcut is `Ctrl+R, Ctrl+S`.
+
+In `Tools` menu, the command `Run OpenCppCoverage` directly run OpenCppCoverage for the startup project. 
+It is equivalent to run `OpenCppCoverage Settings` and click on `Run Coverage` button. 
+This command does not display the program output. 
+The default shortcut is `Ctrl+R, Ctrl+C`.
+
+In the *Solution Explorer* window, from the project contextual menu, you can also run the command `OpenCppCoverage Settings` and `Run OpenCppCoverage`. 
+The behavior is the same as described above except the commands use the selected project and not the startup project.
+
+[[images/ContextualMenu.png]]
 
 ## Settings window
 
@@ -26,7 +37,7 @@ This will open the _settings window_.
 
 The command line tab displays the arguments used when running _OpenCppCoverage.exe_.
  
-For the features available in tabs _Filter_, _Import / Export_ and _Miscellaneous_ please see [Command-line reference](https://opencppcoverage.codeplex.com/wikipage?title=Command-Line%20Reference).
+For the features available in tabs _Filter_, _Import / Export_ and _Miscellaneous_ please see [Command-line reference](https://github.com/OpenCppCoverage/OpenCppCoverage/wiki/Command-line-reference).
  
 After running the coverage, you will see the coverage window.
 
